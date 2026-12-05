@@ -116,7 +116,6 @@ plugins:
           show_root_heading: true
           show_category_heading: true
           members_order: source
-        selection:
           inherited_members: false
 extra:
   social:
