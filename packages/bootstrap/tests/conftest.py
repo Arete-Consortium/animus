@@ -23,6 +23,32 @@ def _force_gc():
 
 
 @pytest.fixture(autouse=True)
+def _isolate_bootstrap_home(monkeypatch, tmp_path_factory):
+    """Keep Bootstrap tests independent of the caller's home directory."""
+    home = tmp_path_factory.mktemp("bootstrap-home")
+    monkeypatch.setenv("HOME", str(home))
+    for name, relative_path in (
+        ("CONFIG", ".config"),
+        ("DATA", ".local/share"),
+        ("STATE", ".local/state"),
+        ("CACHE", ".cache"),
+    ):
+        monkeypatch.setenv(f"XDG_{name}_HOME", str(home / relative_path))
+
+    # These defaults can be captured during test collection, before HOME changes.
+    from animus_bootstrap.config import manager
+    from animus_bootstrap.daemon.platforms import linux, macos
+    from animus_bootstrap.dashboard.routers import logs
+    from animus_bootstrap.intelligence.tools.builtin import filesystem
+
+    monkeypatch.setattr(manager, "_CONFIG_DIR", home / ".config" / "animus")
+    monkeypatch.setattr(linux, "_UNIT_DIR", home / ".config" / "systemd" / "user")
+    monkeypatch.setattr(macos, "_LAUNCH_AGENTS_DIR", home / "Library" / "LaunchAgents")
+    monkeypatch.setattr(logs, "_LOG_FILE", home / ".local" / "share" / "animus" / "animus.log")
+    monkeypatch.setattr(filesystem, "_DEFAULT_ALLOWED_ROOTS", [str(home)])
+
+
+@pytest.fixture(autouse=True)
 def _isolate_animus_secrets(monkeypatch, tmp_path_factory):
     """Point ANIMUS_SECRETS_FILE at a non-existent path so
     ApiSection's secrets-file fallback cannot leak the developer's
@@ -40,7 +66,7 @@ def _isolate_animus_secrets(monkeypatch, tmp_path_factory):
 
 
 @pytest.fixture(autouse=True)
-def _isolate_runtime_state(monkeypatch):
+def _isolate_runtime_state(monkeypatch, _isolate_animus_secrets, _isolate_bootstrap_home):
     """Keep dashboard and task-store globals from leaking between tests."""
     from animus_bootstrap.config.schema import AnimusConfig
     from animus_bootstrap.dashboard.app import app
