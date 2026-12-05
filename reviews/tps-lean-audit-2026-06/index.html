@@ -1,0 +1,3514 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+        <meta name="author" content="your-org">
+      
+      
+        <link rel="canonical" href="https://your-org.github.io/animus/reviews/tps-lean-audit-2026-06/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Animus — Lean Manufacturing Audit - Animus Documentation</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/_mkdocstrings.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#animus-lean-manufacturing-audit" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Animus Documentation" class="md-header__button md-logo" aria-label="Animus Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Animus Documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Animus — Lean Manufacturing Audit
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/your-org/animus" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    your-org/animus
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../getting-started/quickstart/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Getting Started
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../architecture/overview/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Architecture
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../packages/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Packages
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../contributing/setup/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Contributing
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../operators/deployment/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Operators
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../reference/cli-commands/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Reference
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../metrics/G1_EVIDENCE_BASELINE/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Metrics
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../roadmap/current/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Roadmap
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Animus Documentation" class="md-nav__button md-logo" aria-label="Animus Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Animus Documentation
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/your-org/animus" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    your-org/animus
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting Started
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Getting Started
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../getting-started/quickstart/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quickstart
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../getting-started/installation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Installation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../getting-started/concepts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Concepts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Architecture
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Architecture
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../architecture/overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../architecture/memory/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Memory Layer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../architecture/learning/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Learning Layer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../architecture/proactive/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Proactive Engine
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../architecture/citizen-zero/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Citizen Zero
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../architecture/packages/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Packages
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_7" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../architecture/decisions/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Decisions
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_7" id="__nav_3_7_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Decisions
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../architecture/decisions/ADR-001/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-001
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../architecture/decisions/ADL-20260618-001/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADL-20260618-001
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../architecture/standards/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Standards
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../packages/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Packages
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Packages
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../packages/core/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Core
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../packages/forge/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Forge
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../packages/quorum/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quorum
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../packages/bootstrap/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bootstrap
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../packages/kernel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kernel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../packages/types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Types
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../packages/pwa/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PWA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../packages/contracts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Contracts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Contributing
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Contributing
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../contributing/setup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Setup
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../contributing/workflow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Workflow
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../contributing/debugging/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Debugging
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Operators
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Operators
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operators/deployment/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Deployment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operators/configuration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Configuration
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operators/monitoring/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Monitoring
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operators/troubleshooting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operators/local-models/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Working with Local Models
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operators/performance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Performance
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/cli-commands/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CLI Commands
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/head-repl/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Head REPL Commands
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/api/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API Reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/kernel-api/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kernel API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/memory/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Memory System
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/tools/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tools
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/faq/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FAQ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/changelog/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Changelog
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/security/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Security
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7_11" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../reference/whitepapers/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Whitepapers
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_7_11_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7_11">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Whitepapers
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Metrics
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Metrics
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../metrics/G1_EVIDENCE_BASELINE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    G1 Evidence Baseline
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_9" >
+        
+          
+          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Roadmap
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_9">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Roadmap
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../roadmap/current/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Current
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#executive-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Executive Summary
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-7-wastes-evidence-from-the-gemba" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The 7 Wastes — Evidence from the Gemba
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="The 7 Wastes — Evidence from the Gemba">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-overproduction-muda-of-excess" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Overproduction (Muda of Excess)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-inventory-muda-of-stock" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Inventory (Muda of Stock)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-over-processing-muda-of-over-engineering" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Over-Processing (Muda of Over-engineering)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-defects-muda-of-rework" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Defects (Muda of Rework)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5-transport-muda-of-movement" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Transport (Muda of Movement)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#6-waiting-muda-of-delay" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Waiting (Muda of Delay)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#7-motion-muda-of-unnecessary-steps" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Motion (Muda of Unnecessary Steps)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#kaizen-what-to-do-now" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kaizen: What to Do Now
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Kaizen: What to Do Now">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#cut-immediate-removes-waste-frees-capacity" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔴 CUT (Immediate — removes waste, frees capacity)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#repurpose-this-quarter-redirect-sunk-cost-into-value" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🟡 REPURPOSE (This quarter — redirect sunk cost into value)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#double-down-accelerate-these-produce-value" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🟢 DOUBLE DOWN (Accelerate — these produce value)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#future-state-value-stream" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Future-State Value Stream
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Future-State Value Stream">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#current-state-with-waste" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Current State (with waste)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#future-state-lean" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Future State (lean)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-constraint" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Constraint
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#measuring-kaizen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Measuring Kaizen
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#standing-rule-the-7-day-shikumi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Standing Rule: The 7-Day Shikumi
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+    <a href="https://github.com/your-org/animus/blob/main/docs/reviews/tps-lean-audit-2026-06.md" title="Edit this page" class="md-content__button md-icon" rel="edit">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
+    </a>
+  
+  
+
+
+<h1 id="animus-lean-manufacturing-audit">Animus — Lean Manufacturing Audit<a class="headerlink" href="#animus-lean-manufacturing-audit" title="Anchor link to this section">&para;</a></h1>
+<p><strong>Method:</strong> Toyota Production System (TPS) applied to software · Date: 2026-06-14
+<strong>Auditor:</strong> ARETE · Scope: 564 commits across 18 months · Outcome: Cut, Repurpose, Accelerate
+<strong>Doctrine:</strong> <em>"The floor is still the test."</em> — Principle: value is proven only by usage, not by architecture diagrams.</p>
+<hr />
+<h2 id="executive-summary">Executive Summary<a class="headerlink" href="#executive-summary" title="Anchor link to this section">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Waste Type</th>
+<th>Severity</th>
+<th>Evidence</th>
+<th>Count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Overproduction</strong></td>
+<td>🔴 Critical</td>
+<td>Features shipped that have never been used by the sole operator</td>
+<td>8</td>
+</tr>
+<tr>
+<td><strong>Inventory</strong></td>
+<td>🔴 Critical</td>
+<td>Code written, tested, documented — and sitting idle</td>
+<td>6</td>
+</tr>
+<tr>
+<td><strong>Over-processing</strong></td>
+<td>🟡 High</td>
+<td>10/10 security audit on a personal tool; fortress built for a one-person house</td>
+<td>1</td>
+</tr>
+<tr>
+<td><strong>Defects</strong></td>
+<td>🟡 High</td>
+<td>Fixes constitute 43/564 commits (7.6%); 56 security-related PRs chasing a moving standard</td>
+<td>Ongoing</td>
+</tr>
+<tr>
+<td><strong>Transport</strong></td>
+<td>🟡 Medium</td>
+<td>Context fragmented across 7 interfaces; operator's memory, not Animus's, bridges the gaps</td>
+<td>Daily</td>
+</tr>
+<tr>
+<td><strong>Waiting</strong></td>
+<td>🟢 Low</td>
+<td>Local inference waits; budget gates pause cloud calls; these are controlled waits, not waste</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>Motion</strong></td>
+<td>🟢 Low</td>
+<td>Most CLI commands are efficient; dashboard has too many clicks, but operator rarely uses it</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Bottom line:</strong> ~40% of the codebase is actively used. ~35% is speculative infrastructure (built for a future that may never come). ~25% is genuine waste (built, tested, then abandoned).</p>
+<hr />
+<h2 id="the-7-wastes-evidence-from-the-gemba">The 7 Wastes — Evidence from the Gemba<a class="headerlink" href="#the-7-wastes-evidence-from-the-gemba" title="Anchor link to this section">&para;</a></h2>
+<h3 id="1-overproduction-muda-of-excess">1. Overproduction (Muda of Excess)<a class="headerlink" href="#1-overproduction-muda-of-excess" title="Anchor link to this section">&para;</a></h3>
+<blockquote>
+<p><em>Building features before demand exists — or building for hypothetical users.</em></p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Commits</th>
+<th>Proof of Non-Use</th>
+<th>Assessment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Discord bot</strong> (<code>7b4f19c</code>, <code>3d1f788</code>)</td>
+<td>2 major commits, gateway adapter code</td>
+<td>No Discord server for Animus exists. Bot token never generated.</td>
+<td>🔴 <strong>Pure waste.</strong> Built because "channels" were in the architecture.</td>
+</tr>
+<tr>
+<td><strong>Competition watchlist + harvest</strong> (<code>dd86085</code>, <code>635d40f</code>)</td>
+<td>3 commits, cron scheduling</td>
+<td>Watchlist is empty. <code>animus_harvest</code> tool was never invoked.</td>
+<td>🔴 <strong>Speculative.</strong> Competitor monitoring is a product-company need, not a solo-operator need.</td>
+</tr>
+<tr>
+<td><strong>WhatsApp/Signal channel adapters</strong></td>
+<td>Stub implementations in <code>gateway/channels/</code></td>
+<td>No phone numbers, no API keys, no integration.</td>
+<td>🟡 <strong>Placeholder inventory.</strong> Stubs cost little but clutter the mental model.</td>
+</tr>
+<tr>
+<td><strong>Windows service</strong> (<code>e9f4d2f</code>)</td>
+<td>Full <code>WindowsService</code> class with installer</td>
+<td>Operator is Linux-only. No Windows machine in the portfolio.</td>
+<td>🔴 <strong>Complete waste.</strong> Built for "completeness," not need.</td>
+</tr>
+<tr>
+<td><strong>LlamaCppProvider</strong> (<code>79e1037</code>)</td>
+<td>1 commit, full provider</td>
+<td>Never used. Ollama provider handles all local inference.</td>
+<td>🟡 <strong>Duplication.</strong> Ollama is the local path; this is a parallel track that serves the same need with more friction.</td>
+</tr>
+<tr>
+<td><strong>Red-team suite</strong> (<code>5ccf580</code>, <code>b66b5b3</code>)</td>
+<td>2 commits, test harness</td>
+<td>Valuable in principle, but operator has never run it. The adversarial review was driven by the 10/10 audit, not an observed threat.</td>
+<td>🟡 <strong>Over-preparation.</strong> Security-by-threat-model is enterprise discipline; security-by-usage-context is solo discipline.</td>
+</tr>
+<tr>
+<td><strong>Skill evolver + benchmark CI</strong> (<code>62a6d2e</code>)</td>
+<td>1 commit, full module</td>
+<td><code>skills/</code> directory has evolver code. Benchmark results exist. Skill evolution never triggered on a real workflow.</td>
+<td>🟡 <strong>Pipeline without intake.</strong> The machine exists but no material feeds it.</td>
+</tr>
+<tr>
+<td><strong>OGMA synthesis</strong> (<code>bdb93f9</code>, <code>9da89d8</code>)</td>
+<td>2 commits</td>
+<td><code>ogma/</code> package. Never invoked in a real session.</td>
+<td>🟡 <strong>Research artifact.</strong> Valuable as a concept, not as shipped code. Belongs in a research note, not the repo.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Repurpose rule:</strong> Before any feature ships, the acceptance criterion must include: <em>"I will use this within 7 days of merge, or it is cut."</em></p>
+<hr />
+<h3 id="2-inventory-muda-of-stock">2. Inventory (Muda of Stock)<a class="headerlink" href="#2-inventory-muda-of-stock" title="Anchor link to this section">&para;</a></h3>
+<blockquote>
+<p><em>Code that is complete but sits unused — depreciation in real-time.</em></p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>Inventory Item</th>
+<th>Condition</th>
+<th>Depreciation Rate</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Reflection loop</strong> (<code>2d7ff51</code>, <code>40fc1e7</code>)</td>
+<td>Complete, wired, never executed. <code>LEARNED.md</code>: "Last reflection: never"</td>
+<td>Increases as LEARNED.md gets stale</td>
+<td>🔴 <strong>Cut the reflection framework.</strong> Replace with a manual weekly review of <code>animus_recall</code> output.</td>
+</tr>
+<tr>
+<td><strong>Self-improve sandbox</strong> (<code>e9ad264</code>, <code>5d2970b</code>)</td>
+<td>Complete, 52 references in code. No autonomous PR created by it.</td>
+<td>High — code rots without exercise</td>
+<td>🟡 <strong>Freeze.</strong> Do not expand. Only reactivate if operator records 10 feedback entries/week sustained.</td>
+</tr>
+<tr>
+<td><strong>Persona engine</strong> (<code>23799a5</code>, <code>3d912de</code>)</td>
+<td>6 voice presets, 9 knowledge domains, channel routing</td>
+<td>Increasing — personas drift uncalibrated</td>
+<td>🟡 <strong>Reassess after 30 days of PWA daily use.</strong> If not actively switched between, reduce to 1 default persona.</td>
+</tr>
+<tr>
+<td><strong>Proactive checks</strong> (<code>bd147a0</code>, <code>2e12944</code>)</td>
+<td>6 checks, SQLite persistence, outcome capture</td>
+<td>Decaying — checks run but suggestions are dismissed/not seen</td>
+<td>🟡 <strong>Cut to 3 checks.</strong> Keep only: (1) cost anomaly, (2) memory stale, (3) daily task reminder. Delete the rest.</td>
+</tr>
+<tr>
+<td><strong>Quorum v2 EventLog</strong> (<code>6b259f6</code>)</td>
+<td>Bitemporal event log, signal bridge</td>
+<td>Moderate — not consumed by any downstream system</td>
+<td>🟡 <strong>Repurpose.</strong> Turn into a simple audit log for the operator's own quarterly review, not a distributed-coordination primitive.</td>
+</tr>
+<tr>
+<td><strong>Dashboard 20 pages</strong></td>
+<td>All implemented, most never opened</td>
+<td>Stable — but maintenance burden on dependency upgrades</td>
+<td>🟡 <strong>Cut to 5 pages.</strong> Keep: (1) chat, (2) memory browser, (3) status, (4) config, (5) tasks. Merge or delete the rest.</td>
+</tr>
+<tr>
+<td><strong>PWA 4 views</strong></td>
+<td>Chat, Capture, Status, Personas</td>
+<td>Increasing — missing too many features to be daily driver</td>
+<td>🟡 <strong>Keep, but expand selectively.</strong> Priority: memory browser, then tasks. Cut personas view if persona engine is cut.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Lean principle:</strong> Inventory hides problems. If the reflection loop had been used once, the operator would have learned it produces low-signal output and iterated — or killed it. By letting it sit unused, we hid its uselessness behind a green test badge.</p>
+<hr />
+<h3 id="3-over-processing-muda-of-over-engineering">3. Over-Processing (Muda of Over-engineering)<a class="headerlink" href="#3-over-processing-muda-of-over-engineering" title="Anchor link to this section">&para;</a></h3>
+<blockquote>
+<p><em>Doing more than is required to solve the problem.</em></p>
+</blockquote>
+<p><strong>The 10/10 security audit</strong> is the poster child.</p>
+<table>
+<thead>
+<tr>
+<th>Phase</th>
+<th>Effort (commits)</th>
+<th>Real Threat Model</th>
+<th>Return</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A1–A8 (cost + security substrate)</td>
+<td>~15 commits, 3 sessions</td>
+<td>Real — cost overruns and credential leaks happen</td>
+<td>✅ <strong>High.</strong> Protects wallet and keys.</td>
+</tr>
+<tr>
+<td>B1–B7 (eval integrity)</td>
+<td>~20 commits, 3 sessions</td>
+<td>Theoretical — eval framework exists but produces no actionable insights</td>
+<td>🟡 <strong>Medium.</strong> Harder to trust evals that are never used.</td>
+</tr>
+<tr>
+<td>C0–C1 (security enforcement end-to-end)</td>
+<td>~25 commits, 2 PRs</td>
+<td>Real-ish — prevents egress of secrets, but operator is sole user with no external untrusted input</td>
+<td>🟡 <strong>Diminishing returns.</strong> After A4 (content-aware egress), the marginal utility of C1-14 approaches zero.</td>
+</tr>
+<tr>
+<td>D1i–D5i (tiered memory, active inference, replay)</td>
+<td>0 commits — still in roadmap</td>
+<td>Aspirational</td>
+<td>N/A</td>
+</tr>
+<tr>
+<td>E9–E14 (systemd integrity, red-team loop, supply-chain)</td>
+<td>~10 commits</td>
+<td>Extremely theoretical for a solo operator</td>
+<td>🔴 <strong>Over-processing.</strong> These are enterprise-grade controls. The threat model is "what if someone roots my laptop and tampers with the unit file?" The answer is: if they root my laptop, Animus is already compromised.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The jidoka moment:</strong> The whitepaper audit found real gaps. The first 40% of fixes (A1–A4, A6, A7) were necessary. The next 40% (B1–B7, C0) were defensible but not urgent. The final 20% (E9–E14) were the software equivalent of machining parts to 0.001mm tolerance for a garden shed.</p>
+<p><strong>Repurpose rule:</strong> For any security/control feature, the stopping criterion is: <em>"Does the absence of this feature materially increase the probability of operator harm within the next 6 months?"</em> If the answer is "no," it doesn't ship.</p>
+<hr />
+<h3 id="4-defects-muda-of-rework">4. Defects (Muda of Rework)<a class="headerlink" href="#4-defects-muda-of-rework" title="Anchor link to this section">&para;</a></h3>
+<p><strong>Source of truth:</strong></p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>564 total commits since 2025-01
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>  48 feat:  (features)
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>  43 fix:   (bug fixes)
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>  62 docs:  (documentation)
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>  22 test:  (test additions)
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>   2 refactor:
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>  ~387 misc/chore/merge/etc
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>7.6% of commits are fixes.
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>56 commits reference security/CodeQL corrections.
+</span></code></pre></div>
+<table>
+<thead>
+<tr>
+<th>Defect Category</th>
+<th>Root Cause</th>
+<th>Prevention (Poka-yoke)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>CodeQL alerts</strong> (24 → 12 → 6 → 0 progression)</td>
+<td>Dead code paths, empty <code>except</code>, unused imports</td>
+<td>Pre-commit hook with <code>ruff check</code> + <code>mypy --strict</code>. Already partially in place. Needs zero-tolerance gate.</td>
+</tr>
+<tr>
+<td><strong>Migration collisions</strong> (<code>012</code> prefix collision)</td>
+<td>Manual numbering</td>
+<td><code>E15</code> guard — test globs migrations, asserts uniqueness. Now in roadmap.</td>
+</tr>
+<tr>
+<td><strong>API key leakage</strong> (historical)</td>
+<td>Credentials in config files</td>
+<td><code>systemd-creds</code> + <code>gocryptfs</code> already deployed. No plaintext keys in <code>~/.animus/</code>. Poka-yoke: CI rejects PRs with <code>sk-ant</code> patterns.</td>
+</tr>
+<tr>
+<td><strong>Fix cascades</strong> (egress unified → provider wiring missed → follow-up fix)</td>
+<td>Feature crosses too many files</td>
+<td>Single-owner principle: egress logic should live in <code>animus_types</code> only. Provider modules should import, not re-implement. (Fixed in C5.)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The lean read:</strong> 7.6% defect rate is not terrible, but 56 security-related PRs in a solo project suggests the process is catching symptoms, not preventing disease. Poka-yoke beats QC.</p>
+<hr />
+<h3 id="5-transport-muda-of-movement">5. Transport (Muda of Movement)<a class="headerlink" href="#5-transport-muda-of-movement" title="Anchor link to this section">&para;</a></h3>
+<blockquote>
+<p><em>Moving information between tools, sessions, and surfaces.</em></p>
+</blockquote>
+<p><strong>The operator's daily context transport map:</strong></p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>Claude Code session ←→ MCP tools ←→ Animus memory (great — 1 hop)
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>Claude Code session ←→ GitHub issues (manual — operator types URLs)
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>Claude Code session ←→ Todoist (integration exists but rarely used)
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>Claude Code session ←→ Google Calendar (OAuth works but operator doesn't check it)
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>Claude Code session ←→ EVE tools (separate projects, no bridge)
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>Animus dashboard ←→ PWA ←→ CLI (three islands; state doesn't transfer)
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>Portfolio updates ←→ Discord/Slack (operator copies/pastes manually)
+</span></code></pre></div>
+<p><strong>The bottleneck:</strong> The only seamless transport is MCP server ↔ memory. Everything else requires the operator to <em>carry</em> context. This is the opposite of an exocortex.</p>
+<p><strong>Lean prescription:</strong> Don't build more transport mechanisms. Make the <em>existing</em> ones disappear.</p>
+<table>
+<thead>
+<tr>
+<th>Target State</th>
+<th>Current State</th>
+<th>Gap</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Animus suggests next task from GitHub issues + memory</td>
+<td>Animus has GitHub integration but operator manually queries</td>
+<td>Bridge: proactive engine reads open issues, suggests highest-value next task</td>
+</tr>
+<tr>
+<td>Animus knows what EVE projects are active</td>
+<td>EVE tools are separate repos, no bridge</td>
+<td>Bridge: <code>animus_recall</code> should index <code>gatekeeper/</code>, <code>monolith/</code> etc. as part of semantic memory</td>
+</tr>
+<tr>
+<td>Animus calendar suggestions are surfaced <em>in</em> Claude Code session</td>
+<td>Calendar integration exists; operator forgets to check it</td>
+<td>Bridge: MCP <code>animus_brief</code> should include upcoming calendar items when <code>working_hours=true</code></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="6-waiting-muda-of-delay">6. Waiting (Muda of Delay)<a class="headerlink" href="#6-waiting-muda-of-delay" title="Anchor link to this section">&para;</a></h3>
+<p><strong>Controlled waits (not waste):</strong></p>
+<table>
+<thead>
+<tr>
+<th>Wait</th>
+<th>Cause</th>
+<th>Mitigation</th>
+<th>Assessment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Local inference</td>
+<td>RTX class GPU needed, currently CPU fallback</td>
+<td>GPU box build (in progress)</td>
+<td>✅ <strong>Investment wait.</strong> Will resolve with hardware.</td>
+</tr>
+<tr>
+<td>Budget gate</td>
+<td>ET ceiling check before cloud call</td>
+<td>Instant (lock acquisition)</td>
+<td>✅ <strong>Necessary.</strong> Sub-millisecond.</td>
+</tr>
+<tr>
+<td>Test suite</td>
+<td>14,596 tests take 3–5 min</td>
+<td>Parallel CI, selective test runs</td>
+<td>🟡 <strong>Could be leaner.</strong> Run only affected package tests on pre-push. Full suite nightly.</td>
+</tr>
+<tr>
+<td>Reflection loop</td>
+<td>Never triggered</td>
+<td>N/A</td>
+<td>N/A — not a wait, an abandonment</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Uncontrolled waits (waste):</strong></p>
+<table>
+<thead>
+<tr>
+<th>Wait</th>
+<th>Cause</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Switching contexts between 30 projects</td>
+<td>No unified briefing</td>
+<td>MCP <code>animus_brief</code> should auto-fire on <code>cd ~/projects/X</code></td>
+</tr>
+<tr>
+<td>Re-reading previous session</td>
+<td>No session summary auto-generated</td>
+<td><code>animus_remember</code> should tag sessions with one-line summaries</td>
+</tr>
+<tr>
+<td>Finding the right tool</td>
+<td>37 tools, no search</td>
+<td>Tool registry needs a "most used" ranking surfaced in MCP</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="7-motion-muda-of-unnecessary-steps">7. Motion (Muda of Unnecessary Steps)<a class="headerlink" href="#7-motion-muda-of-unnecessary-steps" title="Anchor link to this section">&para;</a></h3>
+<blockquote>
+<p><em>Extra actions to accomplish a task.</em></p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>Task</th>
+<th>Current Steps</th>
+<th>Ideal Steps</th>
+<th>Waste</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Capture a thought</td>
+<td>Open PWA → wait for load → type → save</td>
+<td>Global hotkey → speak/type → auto-save</td>
+<td>3 steps + load time</td>
+</tr>
+<tr>
+<td>Check task status</td>
+<td>Open dashboard → click Tasks → wait for render</td>
+<td>Glance at tray widget or MCP brief</td>
+<td>3 steps</td>
+</tr>
+<tr>
+<td>Approve a tool</td>
+<td>Terminal prompt: "Execute? [Y/n]"</td>
+<td>Pre-approved safe tools + explicit block for risky ones</td>
+<td>1 keystroke + context switch</td>
+</tr>
+<tr>
+<td>Recall a memory</td>
+<td><code>/memory</code> in CLI → type query → read results</td>
+<td>Auto-recall enriched into every Claude Code prompt</td>
+<td>0 steps (already happens via MCP!)</td>
+</tr>
+<tr>
+<td>Run a workflow</td>
+<td><code>cd packages/forge &amp;&amp; animus-forge run workflow.yml</code></td>
+<td>Claude Code <code>/run workflow-name</code> via MCP</td>
+<td>1 command instead of directory + path</td>
+</tr>
+<tr>
+<td>Review yesterday's work</td>
+<td>Search git logs, open GitHub, check Todoist</td>
+<td>"What did I do yesterday?" → Animus synthesizes from audit log</td>
+<td>Multiple manual searches</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The lean read:</strong> The MCP server is the only interface that <em>eliminates</em> motion. Everything else adds it. The strategic priority is clear: <strong>make the MCP layer omnivorous</strong> — consume more operator context automatically — and <strong>deprecate interfaces that require opening.</strong></p>
+<hr />
+<h2 id="kaizen-what-to-do-now">Kaizen: What to Do Now<a class="headerlink" href="#kaizen-what-to-do-now" title="Anchor link to this section">&para;</a></h2>
+<h3 id="cut-immediate-removes-waste-frees-capacity">🔴 CUT (Immediate — removes waste, frees capacity)<a class="headerlink" href="#cut-immediate-removes-waste-frees-capacity" title="Anchor link to this section">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Item</th>
+<th>Why</th>
+<th>How</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C1</td>
+<td><strong>Discord bot + all gateway stubs</strong></td>
+<td>Never used, never will be for a solo operator</td>
+<td>Delete <code>gateway/channels/discord.py</code>, <code>telegram.py</code>, <code>slack.py</code> stubs. Keep WebSocket + Email only (if used).</td>
+</tr>
+<tr>
+<td>C2</td>
+<td><strong>Windows service</strong></td>
+<td>No Windows machine</td>
+<td>Delete <code>daemon/platforms/windows.py</code>. Keep Linux + macOS only.</td>
+</tr>
+<tr>
+<td>C3</td>
+<td><strong>Competition watchlist</strong></td>
+<td>Solo operators don't compete; they build</td>
+<td>Delete <code>watchlist.py</code>, <code>harvest.py</code>. Move conceptual notes to <code>notes/topics/competitive-intel.md</code> if useful.</td>
+</tr>
+<tr>
+<td>C4</td>
+<td><strong>Reflection loop framework</strong></td>
+<td>Never executed; manual weekly review is better</td>
+<td>Delete <code>reflection.py</code>, <code>feedback.py</code> CLI commands. Keep <code>LEARNED.md</code> as a manual journal.</td>
+</tr>
+<tr>
+<td>C5</td>
+<td><strong>Self-improve sandbox</strong></td>
+<td>No production PRs; framework without fruit</td>
+<td>Freeze. Comment out <code>auto_promote_on_improvement</code>. If 30 days pass with no manual trigger, delete.</td>
+</tr>
+<tr>
+<td>C6</td>
+<td><strong>Dashboard pages 6–20</strong></td>
+<td>Admin pages for a non-admin</td>
+<td>Delete: <code>/automations</code>, <code>/activity</code>, <code>/routing</code>, <code>/self-mod</code>, <code>/forge</code>, <code>/timers</code>, <code>/feedback</code>, <code>/proposals</code>. Merge <code>/logs</code> into <code>/status</code>.</td>
+</tr>
+<tr>
+<td>C7</td>
+<td><strong>Skill evolver + benchmark CI</strong></td>
+<td>Evolver exists with no skills to evolve</td>
+<td>Delete <code>evolver/</code>. Benchmarks: move to manual quarterly run, not CI.</td>
+</tr>
+<tr>
+<td>C8</td>
+<td><strong>OGMA synthesis package</strong></td>
+<td>Research artifact, not product code</td>
+<td>Extract to <code>research/ogma-spec.md</code>. Delete <code>packages/ogma/</code>.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Estimated code reduction: ~15,000 lines (~30% of repo).</strong>
+<strong>Test reduction: ~2,000 tests (still leaving 12,000+).</strong>
+<strong>Maintenance burden: Significantly reduced.</strong></p>
+<hr />
+<h3 id="repurpose-this-quarter-redirect-sunk-cost-into-value">🟡 REPURPOSE (This quarter — redirect sunk cost into value)<a class="headerlink" href="#repurpose-this-quarter-redirect-sunk-cost-into-value" title="Anchor link to this section">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Item</th>
+<th>From</th>
+<th>To</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>R1</td>
+<td><strong>Proactive engine</strong></td>
+<td>6 checks, noisy, ignored</td>
+<td>3 checks only: cost anomaly, memory staleness, daily task digest. Output goes to MCP <code>animus_brief</code>, not notifications.</td>
+</tr>
+<tr>
+<td>R2</td>
+<td><strong>Persona engine</strong></td>
+<td>6 presets, 9 domains, over-engineered</td>
+<td>1 persona: "ARETE assistant." Tone: direct, technical, terse. Voice: none (text-only). Delete persona dashboard page.</td>
+</tr>
+<tr>
+<td>R3</td>
+<td><strong>Quorum EventLog</strong></td>
+<td>Distributed-coordination primitive</td>
+<td>Personal audit trail: auto-append every tool call + decision. Monthly review for pattern detection.</td>
+</tr>
+<tr>
+<td>R4</td>
+<td><strong>LlamaCppProvider</strong></td>
+<td>Parallel local inference path</td>
+<td>Consolidate into OllamaProvider. Delete <code>llama.cpp</code> path entirely. Ollama handles all local inference.</td>
+</tr>
+<tr>
+<td>R5</td>
+<td><strong>Dashboard (remaining 5 pages)</strong></td>
+<td>Generic admin panel</td>
+<td>Single-page: Command Center (status + chat + quick capture + task list). HTMX is fine. No SPA needed.</td>
+</tr>
+<tr>
+<td>R6</td>
+<td><strong>PWA</strong></td>
+<td>4 thin views</td>
+<td><strong>One purpose: mobile quick-capture + status glance.</strong> Expand memory browser later. Cut personas/status views if redundant.</td>
+</tr>
+<tr>
+<td>R7</td>
+<td><strong>Red-team suite</strong></td>
+<td>Enterprise adversarial testing</td>
+<td><strong>Quarterly ritual:</strong> run once per quarter, file findings to <code>SECURITY.md</code>, fix only HIGH+. Don't maintain continuous suite.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="double-down-accelerate-these-produce-value">🟢 DOUBLE DOWN (Accelerate — these produce value)<a class="headerlink" href="#double-down-accelerate-these-produce-value" title="Anchor link to this section">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Item</th>
+<th>Why</th>
+<th>Investment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>D1</td>
+<td><strong>MCP server</strong></td>
+<td>Only interface that eliminates motion; used in every session</td>
+<td>Expand to 15 tools: <code>animus_remember_context</code>, <code>animus_daily_brief</code>, <code>animus_task_next</code>, <code>animus_project_switch</code>, <code>animus_decision_log</code></td>
+</tr>
+<tr>
+<td>D2</td>
+<td><strong>BudgetManager + ET enforcement</strong></td>
+<td>Saves real money; prevents runaway spend</td>
+<td>Keep hardening. Add: monthly Pareto report (spend by project, by model). Surface in MCP brief.</td>
+</tr>
+<tr>
+<td>D3</td>
+<td><strong>Memory tiering</strong></td>
+<td>HOT/WARM/COLD works; access tracking is real</td>
+<td>Finish incremental BM25 + LLM consolidation. This is the moat.</td>
+</tr>
+<tr>
+<td>D4</td>
+<td><strong>Forge workflow executor</strong></td>
+<td>Checkpoint/resume, budget gates, proven in CI-like use</td>
+<td>Build 5 "portfolio hygiene" workflows and schedule them weekly via cron. Make them <em>the</em> automation layer.</td>
+</tr>
+<tr>
+<td>D5</td>
+<td><strong>Ollama routing + GPU box</strong></td>
+<td>Marginal cost → $0; sovereignty → absolute</td>
+<td>Complete CUDA box build. Benchmark. Flip <code>ANIMUS_OFFLINE=1</code> to default.</td>
+</tr>
+<tr>
+<td>D6</td>
+<td><strong>Quick-capture</strong></td>
+<td>Highest leverage UI: lowest friction input</td>
+<td>System-tray hotkey (Linux: <code>xdotool</code> or <code>eww</code> widget). Voice or text. One shot → memory.</td>
+</tr>
+<tr>
+<td>D7</td>
+<td><strong>Integrity + encryption at rest</strong></td>
+<td>Already deployed, working, tested</td>
+<td>Maintain. The <code>gocryptfs</code> + <code>systemd-creds</code> stack is already correct. Don't add more.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="future-state-value-stream">Future-State Value Stream<a class="headerlink" href="#future-state-value-stream" title="Anchor link to this section">&para;</a></h2>
+<h3 id="current-state-with-waste">Current State (with waste)<a class="headerlink" href="#current-state-with-waste" title="Anchor link to this section">&para;</a></h3>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>[Need arises] → [Choose interface: CLI/dashboard/PWA/MCP] → [Navigate to right page/command]
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>              → [Query/remember manually] → [Wait for inference (local or cloud)]
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>              → [Review output] → [Decide to act] → [Switch to project/tool]
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>              → [Act manually] → [Forget to record outcome] → [Repeat next session]
+</span></code></pre></div>
+<p><strong>Lead time:</strong> Variable, 5 min–30 min per interaction.
+<strong>Touchpoints:</strong> 4–7.
+<strong>Automation:</strong> Low. Operator carries context.</p>
+<h3 id="future-state-lean">Future State (lean)<a class="headerlink" href="#future-state-lean" title="Anchor link to this section">&para;</a></h3>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>[Need arises] → [MCP auto-brief already enriched context into Claude Code prompt]
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>              → [Claude Code acts with tools, auto-approved for safe ops]
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>              → [Outcome auto-remembered with project tag]
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>              → [Next session begins where last ended, no manual recall]
+</span></code></pre></div>
+<p><strong>Lead time:</strong> Near-zero.
+<strong>Touchpoints:</strong> 1 (Claude Code).
+<strong>Automation:</strong> High. Animus carries context.</p>
+<h3 id="the-constraint">The Constraint<a class="headerlink" href="#the-constraint" title="Anchor link to this section">&para;</a></h3>
+<p>The bottleneck is <strong>not</strong> the model or the memory or the UI.
+The bottleneck is <strong>transport</strong> — moving context between the operator's brain and the tools.</p>
+<p><strong>Elevate the constraint:</strong> Make MCP consume everything. Eliminate all other interfaces as primary surfaces. The dashboard becomes a read-only status page. The PWA becomes a capture-only satellite. The CLI becomes an emergency fallback.</p>
+<hr />
+<h2 id="measuring-kaizen">Measuring Kaizen<a class="headerlink" href="#measuring-kaizen" title="Anchor link to this section">&para;</a></h2>
+<p>How do we know the cuts were correct?</p>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Now</th>
+<th>Target (90 days)</th>
+<th>How to Measure</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lines of code</td>
+<td>~45,000</td>
+<td>~32,000</td>
+<td><code>cloc</code> across <code>packages/*/src/</code></td>
+</tr>
+<tr>
+<td>Test count</td>
+<td>14,596</td>
+<td>~12,500</td>
+<td><code>pytest --collect-only</code></td>
+</tr>
+<tr>
+<td>CI time</td>
+<td>~8 min</td>
+<td>~5 min</td>
+<td>GitHub Actions logs</td>
+</tr>
+<tr>
+<td>Daily MCP tool calls</td>
+<td>~15</td>
+<td>~40</td>
+<td>MCP audit log</td>
+</tr>
+<tr>
+<td>Dashboard opens per week</td>
+<td>~2</td>
+<td>0</td>
+<td>(self-reported)</td>
+</tr>
+<tr>
+<td>PWA opens per week</td>
+<td>~5</td>
+<td>3 (capture only)</td>
+<td>(self-reported)</td>
+</tr>
+<tr>
+<td>Cost per month (API)</td>
+<td>$50–150</td>
+<td>$20–50</td>
+<td><code>cost_audit.py</code> output</td>
+</tr>
+<tr>
+<td>Proactive suggestions acted on</td>
+<td>0</td>
+<td>3/week</td>
+<td>Proactive check outcome log</td>
+</tr>
+<tr>
+<td>Memory recalls per session</td>
+<td>~5</td>
+<td>~8</td>
+<td>MCP audit log</td>
+</tr>
+<tr>
+<td>Time to switch projects</td>
+<td>2 min</td>
+<td>10 sec</td>
+<td><code>/project switch X</code> via MCP</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="standing-rule-the-7-day-shikumi">Standing Rule: The 7-Day Shikumi<a class="headerlink" href="#standing-rule-the-7-day-shikumi" title="Anchor link to this section">&para;</a></h2>
+<p><em>(Shikumi = mechanism/system)</em></p>
+<p>For any new feature, the acceptance test is not "it passes CI." It is:</p>
+<blockquote>
+<p><strong>"Within 7 days of shipping, the operator uses it in a real session, and the interaction is faster, cheaper, or produces a better outcome than the previous method. If not, it is reverted or cut."</strong></p>
+</blockquote>
+<p>This is the software equivalent of <em>jidoka</em> — stop the line and fix the process when quality drops.</p>
+<p>No exceptions. Not for security theater. Not for architectural elegance. Not for "it might be useful someday."</p>
+<p>The floor is still the test.</p>
+<hr />
+<h2 id="related">Related<a class="headerlink" href="#related" title="Anchor link to this section">&para;</a></h2>
+<ul>
+<li><code>docs/INTERFACE_BOOTSTRAP_VISION.md</code> — UX vision (now subject to this audit)</li>
+<li><code>docs/CUDA_AI_BOX_SETUP.md</code> — GPU box build (D5, the hardware enabler)</li>
+<li><code>docs/ROADMAP_TO_10.md</code> — Technical roadmap (now subject to E9–E14 cuts)</li>
+<li><code>docs/PERSONAL_ROADMAP.md</code> — Solo-operator doctrine (aligns perfectly with this audit)</li>
+<li><code>docs/CONSTITUTIONAL_PRINCIPLES.md</code> — P1-P9 (P4 and P7 reinforce the lean posture)</li>
+</ul>
+<hr />
+<p><em>Canonical. Review monthly. Update when cuts are executed. File follow-up ADL for any feature that violates the 7-day shikumi.</em></p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2026 your-org
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://github.com/your-org/animus" target="_blank" rel="noopener" title="github.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://discord.gg/fdzQkrt8" target="_blank" rel="noopener" title="discord.gg" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M492.5 69.8c-.2-.3-.4-.6-.8-.7-38.1-17.5-78.4-30-119.7-37.1-.4-.1-.8 0-1.1.1s-.6.4-.8.8c-5.5 9.9-10.5 20.2-14.9 30.6-44.6-6.8-89.9-6.8-134.4 0-4.5-10.5-9.5-20.7-15.1-30.6-.2-.3-.5-.6-.8-.8s-.7-.2-1.1-.2C162.5 39 122.2 51.5 84.1 69c-.3.1-.6.4-.8.7C7.1 183.5-13.8 294.6-3.6 404.2c0 .3.1.5.2.8s.3.4.5.6c44.4 32.9 94 58 146.8 74.2.4.1.8.1 1.1 0s.7-.4.9-.7c11.3-15.4 21.4-31.8 30-48.8.1-.2.2-.5.2-.8s0-.5-.1-.8-.2-.5-.4-.6-.4-.3-.7-.4c-15.8-6.1-31.2-13.4-45.9-21.9-.3-.2-.5-.4-.7-.6s-.3-.6-.3-.9 0-.6.2-.9.3-.5.6-.7c3.1-2.3 6.2-4.7 9.1-7.1.3-.2.6-.4.9-.4s.7 0 1 .1c96.2 43.9 200.4 43.9 295.5 0 .3-.1.7-.2 1-.2s.7.2.9.4c2.9 2.4 6 4.9 9.1 7.2.2.2.4.4.6.7s.2.6.2.9-.1.6-.3.9-.4.5-.6.6c-14.7 8.6-30 15.9-45.9 21.8-.2.1-.5.2-.7.4s-.3.4-.4.7-.1.5-.1.8.1.5.2.8c8.8 17 18.8 33.3 30 48.8.2.3.6.6.9.7s.8.1 1.1 0c52.9-16.2 102.6-41.3 147.1-74.2.2-.2.4-.4.5-.6s.2-.5.2-.8c12.3-126.8-20.5-236.9-86.9-334.5zm-302 267.7c-29 0-52.8-26.6-52.8-59.2s23.4-59.2 52.8-59.2c29.7 0 53.3 26.8 52.8 59.2 0 32.7-23.4 59.2-52.8 59.2m195.4 0c-29 0-52.8-26.6-52.8-59.2s23.4-59.2 52.8-59.2c29.7 0 53.3 26.8 52.8 59.2 0 32.7-23.2 59.2-52.8 59.2"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.indexes", "search.suggest", "search.highlight", "search.share", "content.code.copy", "content.code.select", "content.action.edit"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
