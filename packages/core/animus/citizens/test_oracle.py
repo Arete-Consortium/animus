@@ -39,6 +39,37 @@ from animus.logging import get_logger
 logger = get_logger("citizens.test_oracle")
 
 
+def _failed_summary_node_ids(output: str) -> list[str]:
+    """Read FAILED node IDs from pytest's short summary, not verbose progress."""
+    in_summary = False
+    node_ids: list[str] = []
+    for line in output.splitlines():
+        if re.fullmatch(r"=+ short test summary info =+", line):
+            in_summary = True
+            continue
+        if line.startswith("="):
+            in_summary = False
+        if not in_summary or not line.startswith("FAILED "):
+            continue
+
+        entry = line.removeprefix("FAILED ")
+        # The first separator outside a parameter ID begins the diagnostic.
+        depth = 0
+        end = len(entry)
+        for i, char in enumerate(entry):
+            if char == "[":
+                depth += 1
+            elif char == "]" and depth:
+                depth -= 1
+            elif not depth and entry.startswith(" - ", i):
+                end = i
+                break
+        node_id = entry[:end].strip()
+        if "::" in node_id:
+            node_ids.append(node_id)
+    return node_ids
+
+
 @dataclass
 class QualityRegression:
     """A detected regression in test or eval quality."""
@@ -137,8 +168,7 @@ class TestOracleCitizen:
                 )
             )
 
-        # Extract specific failing test names
-        failure_lines = re.findall(r"FAILED\s+([\w/._:]+)", pytest_output)
+        failure_lines = _failed_summary_node_ids(pytest_output)
         if failure_lines:
             observations.append(
                 Observation(

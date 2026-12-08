@@ -60,6 +60,28 @@ class TestTestOracleCitizen:
         flaky = [o for o in observations if o.context.get("pattern_type") == "flaky_test"]
         assert len(flaky) == 1
 
+    def test_failure_ids_preserve_parameters_and_exclude_diagnostics(self):
+        pytest_output = (
+            "=========================== short test summary info ===========================\n"
+            "FAILED test-oracle.py::test_parameter[alpha - beta] - AssertionError: [detail]\n"
+            "FAILED test_plain.py::TestGroup::test_nested[outer[inner] - beta]\n"
+            "FAILED test_plain.py::test_failure - RuntimeError: sample\n"
+            "========================= 3 failed in 0.1s =========================\n"
+            "FAILED not-in-summary.py::test_noise\n"
+        )
+        observations = TestOracleCitizen().observe_test_failures(pytest_output)
+        failure = next(o for o in observations if "failing_tests" in o.context)
+        assert failure.context["failing_tests"] == [
+            "test-oracle.py::test_parameter[alpha - beta]",
+            "test_plain.py::TestGroup::test_nested[outer[inner] - beta]",
+            "test_plain.py::test_failure",
+        ]
+
+    def test_verbose_only_output_does_not_report_a_passing_node_as_failed(self):
+        pytest_output = "test_plain.py::test_failure FAILED\ntest_plain.py::test_success PASSED\n"
+        observations = TestOracleCitizen().observe_test_failures(pytest_output)
+        assert all("failing_tests" not in o.context for o in observations)
+
     # ------------------------------------------------------------------
     # observe_coverage_gaps
     # ------------------------------------------------------------------
