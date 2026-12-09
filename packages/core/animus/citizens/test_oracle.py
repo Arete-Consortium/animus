@@ -153,16 +153,30 @@ class TestOracleCitizen:
                 )
             )
 
-        # Detect flaky patterns: FAILED in output followed by PASSED (rerun)
-        flaky_runs = re.findall(r"FAILED.*?\n.*?PASSED", pytest_output, re.DOTALL)
+        # Verbose results put the status after the full node ID. Progress is optional.
+        failed_nodes: set[str] = set()
+        flaky_runs = 0
+        for line in pytest_output.splitlines():
+            line = line.strip()
+            if line.startswith(("FAILED ", "PASSED ")):
+                continue  # Short-summary entries are not execution events.
+            match = re.fullmatch(r"(.+?::.+?)\s+(FAILED|PASSED)(?:\s+\[\s*\d+%\])?", line)
+            if match is None:
+                continue
+            node_id, outcome = match.groups()
+            if outcome == "FAILED":
+                failed_nodes.add(node_id)
+            elif node_id in failed_nodes:
+                failed_nodes.remove(node_id)
+                flaky_runs += 1
         if flaky_runs:
             observations.append(
                 Observation(
                     source="test_oracle",
-                    description=f"Detected {len(flaky_runs)} potential flaky test(s) (failed then passed on rerun)",
+                    description=f"Detected {flaky_runs} potential flaky test(s) (failed then passed on rerun)",
                     severity="medium",
                     context={
-                        "flaky_count": len(flaky_runs),
+                        "flaky_count": flaky_runs,
                         "pattern_type": "flaky_test",
                     },
                 )
