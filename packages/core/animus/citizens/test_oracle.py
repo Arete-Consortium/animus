@@ -160,9 +160,7 @@ class TestOracleCitizen:
             line = line.strip()
             if line.startswith(("FAILED ", "PASSED ")):
                 continue  # Short-summary entries are not execution events.
-            match = re.fullmatch(
-                r"(.+?::.+?)\s+(FAILED|PASSED)(?:\s+\[\s*\d+%\])?", line
-            )
+            match = re.fullmatch(r"(.+?::.+?)\s+(FAILED|PASSED)(?:\s+\[\s*\d+%\])?", line)
             if match is None:
                 continue
             node_id, outcome = match.groups()
