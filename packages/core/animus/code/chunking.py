@@ -280,6 +280,13 @@ def _chunk_python(content: str, config: ChunkingConfig) -> list[CodeChunk]:
                         )
                 covered.update(range(start, end + 1))
             else:
+                # Keep the split estimate based on the class body. Only expand
+                # the source range once we know the class will stay whole.
+                if node.decorator_list:
+                    start = node.decorator_list[0].lineno
+                    # The AST can point inside a parenthesized decorator expression.
+                    while start > 1 and not lines[start - 1].lstrip().startswith("@"):
+                        start -= 1
                 chunks.append(
                     CodeChunk(
                         content="".join(lines[start - 1 : end]).rstrip(),

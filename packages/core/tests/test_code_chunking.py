@@ -50,6 +50,32 @@ class TestChunkPython:
         assert classes[0].metadata["name"] == "Foo"
         assert len(methods) == 0
 
+    def test_unsplit_class_retains_decorators_at_split_boundary(self):
+        code = "@register\n@registry.option\nclass Foo:\n    def bar(self):\n        pass\n"
+        # 75 estimated characters from the class line fit in an 80-character budget.
+        chunks = _chunk_python(code, ChunkingConfig(max_chunk_tokens=20))
+        assert [(chunk.chunk_type, chunk.start_line, chunk.end_line) for chunk in chunks] == [
+            (ChunkType.CLASS, 1, 5)
+        ]
+        assert chunks[0].content == code.rstrip()
+
+    def test_unsplit_class_starts_at_parenthesized_decorator_marker(self):
+        code = "# note\n@(\n    register\n)\nclass Foo:\n    pass\n"
+        chunks = _chunk_python(code, ChunkingConfig())
+        assert len(chunks) == 1
+        assert chunks[0].chunk_type == ChunkType.CLASS
+        assert chunks[0].start_line == 2
+        assert chunks[0].content == code.split("\n", 1)[1].rstrip()
+
+    def test_decorated_class_above_budget_preserves_method_split(self):
+        code = "@register\nclass Foo:\n    def bar(self):\n        pass\n"
+        # The class alone exceeds this 72-character budget.
+        chunks = _chunk_python(code, ChunkingConfig(max_chunk_tokens=18))
+        assert [(chunk.chunk_type, chunk.start_line, chunk.end_line) for chunk in chunks] == [
+            (ChunkType.METHOD, 3, 4),
+            (ChunkType.MODULE, 1, 1),
+        ]
+
     def test_large_class_split_into_methods(self):
         # Build a class with many methods so it exceeds the char budget
         lines = ["class Big:", '    """A big class."""', ""]
