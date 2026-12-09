@@ -60,6 +60,34 @@ class TestTestOracleCitizen:
         flaky = [o for o in observations if o.context.get("pattern_type") == "flaky_test"]
         assert len(flaky) == 1
 
+    def test_flaky_rerun_matches_full_node_with_optional_progress(self):
+        pytest_output = (
+            "test_x.py::test_case[alpha - beta] FAILED [ 33%]\n"
+            "test_x.py::test_other PASSED [ 66%]\n"
+            "test_x.py::test_case[alpha - beta] PASSED\n"
+        )
+        observations = TestOracleCitizen().observe_test_failures(pytest_output)
+        assert [o.context["flaky_count"] for o in observations if "flaky_count" in o.context] == [1]
+
+    def test_flaky_rerun_excludes_different_parameter_ids(self):
+        pytest_output = (
+            "test_x.py::test_case[alpha - beta] FAILED\n"
+            "test_x.py::test_case[alpha - gamma] PASSED [100%]\n"
+        )
+        observations = TestOracleCitizen().observe_test_failures(pytest_output)
+        assert all("flaky_count" not in o.context for o in observations)
+
+    def test_flaky_rerun_excludes_pass_before_failure_and_summary(self):
+        pytest_output = (
+            "test_x.py::test_y PASSED [ 50%]\n"
+            "test_x.py::test_y FAILED [100%]\n"
+            "=========================== short test summary info ===========================\n"
+            "FAILED test_x.py::test_z\n"
+            "test_x.py::test_z PASSED\n"
+        )
+        observations = TestOracleCitizen().observe_test_failures(pytest_output)
+        assert all("flaky_count" not in o.context for o in observations)
+
     def test_failure_ids_preserve_parameters_and_exclude_diagnostics(self):
         pytest_output = (
             "=========================== short test summary info ===========================\n"
