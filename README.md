@@ -1,20 +1,20 @@
-# Animus — An Intelligent Computing Environment You Own
+# Arete Mind — An Intelligent Computing Environment You Own
 
 **Local-first AI infrastructure for modular, governed, and interoperable intelligent systems.**
 
 **Version:** v2.3.0 (root and Core; other packages are independently versioned).
 
-![CI](https://github.com/Arete-Consortium/animus/workflows/CI/badge.svg)
-![First-Run](https://github.com/Arete-Consortium/animus/workflows/First-Run%20Verification/badge.svg)
-![CodeQL](https://github.com/Arete-Consortium/animus/workflows/CodeQL%20Security%20Scan/badge.svg)
-![Security](https://github.com/Arete-Consortium/animus/workflows/Security/badge.svg)
+![CI](https://github.com/AreteDriver/arete-mind/workflows/CI/badge.svg)
+![First-Run](https://github.com/AreteDriver/arete-mind/workflows/First-Run%20Verification/badge.svg)
+![CodeQL](https://github.com/AreteDriver/arete-mind/workflows/CodeQL%20Security%20Scan/badge.svg)
+![Security](https://github.com/AreteDriver/arete-mind/workflows/Security/badge.svg)
 [![PyPI - convergentAI](https://img.shields.io/pypi/v/convergentAI?label=convergentAI&color=blue)](https://pypi.org/project/convergentAI/)
-![License](https://img.shields.io/github/license/Arete-Consortium/animus)
-![Animus Architect Citizen](docs/assets/animus-architect-demo.gif)
+![License](https://img.shields.io/github/license/AreteDriver/arete-mind)
+![Arete Mind Architect Citizen](docs/assets/animus-architect-demo.gif)
 
-Animus is an open-source project exploring how intelligence can become a capability of a computing environment rather than a feature confined to an individual application.
+Arete Mind (formerly Animus) is an open-source project exploring how intelligence can become a capability of a computing environment rather than a feature confined to an individual application.
 
-Today, Animus provides a personal AI assistant, persistent memory, multi-agent workflow orchestration, coordination, and operational interfaces. These are the foundations of a broader architecture, not a claim that the complete vision has been realized.
+Today, Arete Mind provides a personal AI assistant, persistent memory, multi-agent workflow orchestration, coordination, and operational interfaces. These are the foundations of a broader architecture, not a claim that the complete vision has been realized.
 
 **Platform:** Linux is the current implementation and supported public deployment target. Broader operating-system and hardware independence are long-term objectives, not current compatibility guarantees.
 
@@ -22,7 +22,7 @@ Today, Animus provides a personal AI assistant, persistent memory, multi-agent w
 
 ## North Star
 
-Animus aims to enable a personal, local-first intelligent computing environment in which awareness, memory, reasoning, orchestration, governance, and execution are modular, interoperable capabilities.
+Arete Mind aims to enable a personal, local-first intelligent computing environment in which awareness, memory, reasoning, orchestration, governance, and execution are modular, interoperable capabilities.
 
 Drawing from ambient intelligence, edge AI, distributed computing, and agent systems, the project explores how these capabilities can cooperate across heterogeneous hardware and software while preserving human authority.
 
@@ -57,7 +57,7 @@ The following diagram describes the **North Star**, not a deployed topology or a
 flowchart TD
     H[Human authority: identity, preferences, permissions] --> I[Interaction: CLI, dashboard, mobile, API]
     I --> A
-    subgraph A[Animus coordination environment]
+    subgraph A[Arete Mind coordination environment]
         W[Awareness and resource discovery]
         M[Memory and context]
         R[Reasoning: local and hosted models]
@@ -74,7 +74,7 @@ flowchart TD
     E -->|Results and evidence| G
 ```
 
-Animus coordinates capabilities rather than requiring that every capability be implemented inside Animus. Governance and execution are distinct responsibilities: an executor cannot grant itself authority or decide unilaterally that its work is acceptable.
+Arete Mind coordinates capabilities rather than requiring that every capability be implemented inside Arete Mind. Governance and execution are distinct responsibilities: an executor cannot grant itself authority or decide unilaterally that its work is acceptable.
 
 Environmental awareness, automatic resource discovery, portable distributed execution, and cross-device continuity are target capabilities. The diagram does not imply that they are available end to end today.
 
@@ -99,7 +99,7 @@ The current conceptual architecture and package architecture describe different 
 
 Autonomous improvement proposals generated from codebase observation:
 
-![Animus Architect Citizen](docs/assets/animus-architect-demo.gif)
+![Arete Mind Architect Citizen](docs/assets/animus-architect-demo.gif)
 
 ---
 
@@ -129,10 +129,10 @@ These are visible in the code, not aspirational:
 
 ### First-Time User (5 minutes, no API keys)
 
-The fastest way to verify Animus works on your machine:
+The fastest way to verify Arete Mind works on your machine:
 
 ```bash
-git clone https://github.com/Arete-Consortium/animus && cd animus
+git clone https://github.com/AreteDriver/arete-mind && cd arete-mind
 pip install -e packages/types/ -e "packages/core/[dev]" -e packages/kernel/ -e packages/contracts/
 python -c "import animus; print('OK — version', animus.__version__)"
 export ANIMUS_CITIZENS_CODEBASE_PATH="$(pwd)"
@@ -146,7 +146,7 @@ You should see a scan of the repository and a generated improvement proposal wit
 ### Full Stack (dashboard + PWA)
 
 ```bash
-git clone https://github.com/Arete-Consortium/animus && cd animus
+git clone https://github.com/AreteDriver/arete-mind && cd arete-mind
 pip install -e packages/bootstrap/ -e packages/kernel/ -e packages/core/ -e packages/contracts/
 cd packages/pwa && npm install && npm run build && cd ../..
 animus-bootstrap serve
@@ -252,7 +252,7 @@ overlaps = graph.find_overlapping(agent_id="reviewer")
 
 ### Self-Improvement
 
-Animus can analyze and improve its own codebase:
+Arete Mind can analyze and improve its own codebase:
 
 ```bash
 # CLI: analyze and improve
@@ -279,7 +279,7 @@ The self-improve pipeline: analyze → plan → safety check → sandbox test �
 
 ## Ecosystem
 
-These projects are complementary, independently useful capabilities. Listing a project here does not imply that its integration into Animus is complete.
+These projects are complementary, independently useful capabilities. Listing a project here does not imply that its integration into Arete Mind is complete.
 
 - **[ForgeHand](https://github.com/AreteDriver/Forgehand-public)** — Governed software-engineering execution environment; public architectural overview, private implementation.
 - **Loop Governor** — Standalone governance boundary for task authority, scope, evidence, budgets, escalation, and completion decisions.
@@ -313,11 +313,11 @@ These are directional priorities rather than release commitments. The [roadmap](
 
 ## Development and verification
 
-Animus is actively developed using AI-assisted engineering with human oversight and review. Automated tests, linting, schema checks, security checks, and evidence requirements support verification. Exact test totals and package versions should be sourced from current CI and package metadata rather than static README estimates.
+Arete Mind is actively developed using AI-assisted engineering with human oversight and review. Automated tests, linting, schema checks, security checks, and evidence requirements support verification. Exact test totals and package versions should be sourced from current CI and package metadata rather than static README estimates.
 
 ## Research and collaboration
 
-Animus explores the intersection of ambient intelligence, edge AI, distributed systems, persistent memory, and governed agent infrastructure.
+Arete Mind explores the intersection of ambient intelligence, edge AI, distributed systems, persistent memory, and governed agent infrastructure.
 
 Questions motivating this work include:
 
