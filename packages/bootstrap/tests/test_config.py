@@ -40,6 +40,14 @@ from animus_bootstrap.config.schema import (
 # ------------------------------------------------------------------
 
 
+def test_default_config_writes_only_inside_the_pytest_home(tmp_path_factory) -> None:
+    manager = ConfigManager()
+    config_path = manager.get_config_path()
+    assert config_path.is_relative_to(tmp_path_factory.getbasetemp())
+    manager.save(manager.load())
+    assert config_path.is_file()
+
+
 class TestLoadNoFile:
     """Loading when no config file exists returns pure defaults."""
 

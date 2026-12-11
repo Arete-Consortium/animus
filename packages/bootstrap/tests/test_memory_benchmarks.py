@@ -10,6 +10,7 @@ Run with:
 from __future__ import annotations
 
 import asyncio
+from itertools import cycle
 from pathlib import Path
 from typing import TYPE_CHECKING
 
@@ -24,6 +25,10 @@ except ImportError:
 
 pytestmark = pytest.mark.skipif(not _HAS_BENCHMARK, reason="pytest-benchmark not installed")
 
+from animus_bootstrap.intelligence.memory_backends.chromadb_backend import (  # noqa: E402
+    HAS_CHROMADB,
+    ChromaDBMemoryBackend,
+)
 from animus_bootstrap.intelligence.memory_backends.sqlite_backend import (  # noqa: E402
     SQLiteMemoryBackend,
 )
@@ -34,15 +39,6 @@ if TYPE_CHECKING:
 # ---------------------------------------------------------------------------
 # ChromaDB conditional import
 # ---------------------------------------------------------------------------
-
-try:
-    from animus_bootstrap.intelligence.memory_backends.chromadb_backend import (
-        ChromaDBMemoryBackend,
-    )
-
-    HAS_CHROMADB = True
-except (ImportError, RuntimeError):
-    HAS_CHROMADB = False
 
 skip_no_chromadb = pytest.mark.skipif(
     not HAS_CHROMADB,
@@ -116,39 +112,40 @@ class TestSQLiteBenchmarks:
         """Benchmark: insert 100 memories into SQLite."""
         backend = SQLiteMemoryBackend(tmp_path / "store_bench.db")
 
-        counter = iter(range(NUM_MEMORIES))
+        samples = cycle(SAMPLE_MEMORIES)
 
         def store_one() -> str:
-            idx = next(counter)
-            mem_type, content, meta = SAMPLE_MEMORIES[idx]
+            mem_type, content, meta = next(samples)
             return _run(backend.store(mem_type, content, meta))  # type: ignore[return-value]
 
-        benchmark.pedantic(store_one, iterations=NUM_MEMORIES, rounds=1)
+        benchmark.pedantic(store_one, rounds=NUM_MEMORIES)
         backend.close()
 
     def test_search(self, tmp_path: Path, benchmark: BenchmarkFixture) -> None:
         """Benchmark: search across 100 stored memories in SQLite."""
         backend, _ids = _seed_sqlite(tmp_path)
 
-        query_iter = iter(SEARCH_QUERIES * 20)  # 100 queries
+        query_iter = cycle(SEARCH_QUERIES)
 
         def search_one() -> list[dict]:
             q = next(query_iter)
             return _run(backend.search(q, limit=10))  # type: ignore[return-value]
 
-        benchmark.pedantic(search_one, iterations=NUM_MEMORIES, rounds=1)
+        benchmark.pedantic(search_one, rounds=NUM_MEMORIES)
         backend.close()
 
     def test_delete(self, tmp_path: Path, benchmark: BenchmarkFixture) -> None:
         """Benchmark: delete 50 memories from SQLite."""
-        backend, ids = _seed_sqlite(tmp_path)
-        delete_ids = iter(ids[:NUM_DELETES])
+        backend, _ids = _seed_sqlite(tmp_path)
 
-        def delete_one() -> bool:
-            mid = next(delete_ids)
+        def setup_delete() -> tuple[tuple[str], dict]:
+            mid = asyncio.run(backend.store(*SAMPLE_MEMORIES[0]))
+            return (mid,), {}
+
+        def delete_one(mid: str) -> bool:
             return _run(backend.delete(mid))  # type: ignore[return-value]
 
-        benchmark.pedantic(delete_one, iterations=NUM_DELETES, rounds=1)
+        assert benchmark.pedantic(delete_one, setup=setup_delete, rounds=NUM_DELETES)
         backend.close()
 
     def test_get_stats(self, tmp_path: Path, benchmark: BenchmarkFixture) -> None:
@@ -175,39 +172,40 @@ class TestChromaDBBenchmarks:
         """Benchmark: insert 100 memories into ChromaDB."""
         backend = ChromaDBMemoryBackend()
 
-        counter = iter(range(NUM_MEMORIES))
+        samples = cycle(SAMPLE_MEMORIES)
 
         def store_one() -> str:
-            idx = next(counter)
-            mem_type, content, meta = SAMPLE_MEMORIES[idx]
+            mem_type, content, meta = next(samples)
             return _run(backend.store(mem_type, content, meta))  # type: ignore[return-value]
 
-        benchmark.pedantic(store_one, iterations=NUM_MEMORIES, rounds=1)
+        benchmark.pedantic(store_one, rounds=NUM_MEMORIES)
         backend.close()
 
     def test_search(self, benchmark: BenchmarkFixture) -> None:
         """Benchmark: search across 100 stored memories in ChromaDB."""
         backend, _ids = _seed_chromadb()
 
-        query_iter = iter(SEARCH_QUERIES * 20)
+        query_iter = cycle(SEARCH_QUERIES)
 
         def search_one() -> list[dict]:
             q = next(query_iter)
             return _run(backend.search(q, limit=10))  # type: ignore[return-value]
 
-        benchmark.pedantic(search_one, iterations=NUM_MEMORIES, rounds=1)
+        benchmark.pedantic(search_one, rounds=NUM_MEMORIES)
         backend.close()
 
     def test_delete(self, benchmark: BenchmarkFixture) -> None:
         """Benchmark: delete 50 memories from ChromaDB."""
-        backend, ids = _seed_chromadb()
-        delete_ids = iter(ids[:NUM_DELETES])
+        backend, _ids = _seed_chromadb()
 
-        def delete_one() -> bool:
-            mid = next(delete_ids)
+        def setup_delete() -> tuple[tuple[str], dict]:
+            mid = asyncio.run(backend.store(*SAMPLE_MEMORIES[0]))
+            return (mid,), {}
+
+        def delete_one(mid: str) -> bool:
             return _run(backend.delete(mid))  # type: ignore[return-value]
 
-        benchmark.pedantic(delete_one, iterations=NUM_DELETES, rounds=1)
+        assert benchmark.pedantic(delete_one, setup=setup_delete, rounds=NUM_DELETES)
         backend.close()
 
     def test_get_stats(self, benchmark: BenchmarkFixture) -> None:
